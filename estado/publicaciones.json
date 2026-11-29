@@ -943,6 +943,21 @@
       "permalink": "https://www.instagram.com/reel/DgSorvZKXxD/",
       "publicado_utc": "2026-11-28T16:01:01Z",
       "retraso_min": 1
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "glos_01",
+      "estilo": "curiosidad",
+      "variante": 0,
+      "imagen": "glos_01.mp4",
+      "asset": "curiosidad",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "curiosidad",
+      "media_id": "18112482019921809",
+      "permalink": "https://www.instagram.com/reel/DgVNefFMRgB/",
+      "publicado_utc": "2026-11-29T16:01:01Z",
+      "retraso_min": 1
     }
   ]
 }

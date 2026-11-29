@@ -1,15 +1,16 @@
 # Estado del publicador de Instagram
-_Actualizado: 2026-11-28 17:01 (hora de Madrid)_
+_Actualizado: 2026-11-29 17:01 (hora de Madrid)_
 
 ## Resumen
 - Sistema: ✅ activo
 - Token de Instagram: no caduca (usuario del sistema). Si algún día falla, se genera otro y se guarda en el secreto `IG_ACCESS_TOKEN`.
-- Publicaciones hechas: 62
-- Última: 2026-11-28 · https://www.instagram.com/reel/DgSorvZKXxD/
+- Publicaciones hechas: 63
+- Última: 2026-11-29 · https://www.instagram.com/reel/DgVNefFMRgB/
 
 ## Últimas publicaciones
 | Fecha | Tema | Estilo | Retraso | Enlace |
 |---|---|---|---|---|
+| 2026-11-29 | glos_01 | curiosidad | 1 min | https://www.instagram.com/reel/DgVNefFMRgB/ |
 | 2026-11-28 | quepasa_05 | curiosidad | 1 min | https://www.instagram.com/reel/DgSorvZKXxD/ |
 | 2026-11-27 | especial_bf_2 | curiosidad | 1 min | https://www.instagram.com/reel/DgQD7KfSU-H/ |
 | 2026-11-27 · reel | Automatización de procesos | reel | 1 min | https://www.instagram.com/reel/DgP2Ne-JrJk/ |
@@ -19,7 +20,6 @@ _Actualizado: 2026-11-28 17:01 (hora de Madrid)_
 | 2026-11-25 · reel | Software, scripts y apps a medida | reel | 1 min | https://www.instagram.com/reel/DgKsqEtO5bu/ |
 | 2026-11-24 | idea_213 | curiosidad | 1 min | https://www.instagram.com/reel/DgIVgdHSuux/ |
 | 2026-11-24 · reel | PC de alta gama (custom loop) | reel | 1 min | https://www.instagram.com/reel/DgIH0DphQ0n/ |
-| 2026-11-23 | especial_bf_1 | curiosidad | 1 min | https://www.instagram.com/reel/DgFw0NxRofC/ |
 
 ## Próximas 10 previstas
 | Fecha | Tema | Estilo |
