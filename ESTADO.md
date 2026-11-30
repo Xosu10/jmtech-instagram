@@ -1,15 +1,16 @@
 # Estado del publicador de Instagram
-_Actualizado: 2026-11-30 15:01 (hora de Madrid)_
+_Actualizado: 2026-11-30 17:01 (hora de Madrid)_
 
 ## Resumen
 - Sistema: ✅ activo
 - Token de Instagram: no caduca (usuario del sistema). Si algún día falla, se genera otro y se guarda en el secreto `IG_ACCESS_TOKEN`.
-- Publicaciones hechas: 64
-- Última: 2026-11-30 · https://www.instagram.com/reel/DgXkjvPho2d/
+- Publicaciones hechas: 65
+- Última: 2026-11-30 · https://www.instagram.com/reel/DgXyST6N7er/
 
 ## Últimas publicaciones
 | Fecha | Tema | Estilo | Retraso | Enlace |
 |---|---|---|---|---|
+| 2026-11-30 | especial_bf_3 | curiosidad | 1 min | https://www.instagram.com/reel/DgXyST6N7er/ |
 | 2026-11-30 · reel | Cambio de pantalla de tablet | reel | 1 min | https://www.instagram.com/reel/DgXkjvPho2d/ |
 | 2026-11-29 | glos_01 | curiosidad | 1 min | https://www.instagram.com/reel/DgVNefFMRgB/ |
 | 2026-11-28 | quepasa_05 | curiosidad | 1 min | https://www.instagram.com/reel/DgSorvZKXxD/ |
@@ -19,7 +20,6 @@ _Actualizado: 2026-11-30 15:01 (hora de Madrid)_
 | 2026-11-26 · reel | ¿Qué le pasa a tu equipo? | reel | 1 min | https://www.instagram.com/reel/DgNRcFhuidv/ |
 | 2026-11-25 | idea_031 | curiosidad | 11 min | https://www.instagram.com/reel/DgK7dJQKtQ8/ |
 | 2026-11-25 · reel | Software, scripts y apps a medida | reel | 1 min | https://www.instagram.com/reel/DgKsqEtO5bu/ |
-| 2026-11-24 | idea_213 | curiosidad | 1 min | https://www.instagram.com/reel/DgIVgdHSuux/ |
 
 ## Próximas 10 previstas
 | Fecha | Tema | Estilo |
