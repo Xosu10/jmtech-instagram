@@ -958,6 +958,22 @@
       "permalink": "https://www.instagram.com/reel/DgVNefFMRgB/",
       "publicado_utc": "2026-11-29T16:01:01Z",
       "retraso_min": 1
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "tablet_pantalla",
+      "estilo": "reel",
+      "variante": 0,
+      "imagen": "reel_2026-11-30.mp4",
+      "asset": "tablet_pantalla_bateria_aislado_01.png",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "reel",
+      "media_id": "18194548186409342",
+      "permalink": "https://www.instagram.com/reel/DgXkjvPho2d/",
+      "publicado_utc": "2026-11-30T14:01:03Z",
+      "retraso_min": 1,
+      "musica": "mondamusic-synthwave-572999.mp3"
     }
   ]
 }
