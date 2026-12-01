@@ -1,15 +1,16 @@
 # Estado del publicador de Instagram
-_Actualizado: 2026-12-01 15:01 (hora de Madrid)_
+_Actualizado: 2026-12-01 17:01 (hora de Madrid)_
 
 ## Resumen
 - Sistema: ✅ activo
 - Token de Instagram: no caduca (usuario del sistema). Si algún día falla, se genera otro y se guarda en el secreto `IG_ACCESS_TOKEN`.
-- Publicaciones hechas: 66
-- Última: 2026-12-01 · https://www.instagram.com/reel/DgaJbbLSHsC/
+- Publicaciones hechas: 67
+- Última: 2026-12-01 · https://www.instagram.com/reel/DgaXHJgt9CY/
 
 ## Últimas publicaciones
 | Fecha | Tema | Estilo | Retraso | Enlace |
 |---|---|---|---|---|
+| 2026-12-01 | mito_05 | curiosidad | 1 min | https://www.instagram.com/reel/DgaXHJgt9CY/ |
 | 2026-12-01 · reel | Servicio técnico en remoto | reel | 1 min | https://www.instagram.com/reel/DgaJbbLSHsC/ |
 | 2026-11-30 | especial_bf_3 | curiosidad | 1 min | https://www.instagram.com/reel/DgXyST6N7er/ |
 | 2026-11-30 · reel | Cambio de pantalla de tablet | reel | 1 min | https://www.instagram.com/reel/DgXkjvPho2d/ |
@@ -19,7 +20,6 @@ _Actualizado: 2026-12-01 15:01 (hora de Madrid)_
 | 2026-11-27 · reel | Automatización de procesos | reel | 1 min | https://www.instagram.com/reel/DgP2Ne-JrJk/ |
 | 2026-11-26 | glos_28 | curiosidad | 0 min | https://www.instagram.com/reel/DgNfFcDuwuF/ |
 | 2026-11-26 · reel | ¿Qué le pasa a tu equipo? | reel | 1 min | https://www.instagram.com/reel/DgNRcFhuidv/ |
-| 2026-11-25 | idea_031 | curiosidad | 11 min | https://www.instagram.com/reel/DgK7dJQKtQ8/ |
 
 ## Próximas 10 previstas
 | Fecha | Tema | Estilo |
