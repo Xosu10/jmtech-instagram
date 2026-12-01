@@ -989,6 +989,22 @@
       "permalink": "https://www.instagram.com/reel/DgXyST6N7er/",
       "publicado_utc": "2026-11-30T16:01:08Z",
       "retraso_min": 1
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "soporte_remoto",
+      "estilo": "reel",
+      "variante": 0,
+      "imagen": "reel_2026-12-01.mp4",
+      "asset": "empresa_soporte_remoto_aislado_01.png",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "reel",
+      "media_id": "18111630794315850",
+      "permalink": "https://www.instagram.com/reel/DgaJbbLSHsC/",
+      "publicado_utc": "2026-12-01T14:01:43Z",
+      "retraso_min": 1,
+      "musica": "the_mountain-retrowave-137012.mp3"
     }
   ]
 }
