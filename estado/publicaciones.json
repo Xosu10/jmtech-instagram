@@ -1036,6 +1036,21 @@
       "publicado_utc": "2026-12-02T14:01:20Z",
       "retraso_min": 1,
       "musica": "9jackjack8-progressive-retrowave-295305.mp3"
+    },
+    {
+      "fecha": "2026-12-02",
+      "tema": "idea_101",
+      "estilo": "curiosidad",
+      "variante": 0,
+      "imagen": "idea_101.mp4",
+      "asset": "curiosidad",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "curiosidad",
+      "media_id": "18006298112806986",
+      "permalink": "https://www.instagram.com/reel/Dgc75oiuWtb/",
+      "publicado_utc": "2026-12-02T16:01:19Z",
+      "retraso_min": 1
     }
   ]
 }
