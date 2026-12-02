@@ -1020,6 +1020,22 @@
       "permalink": "https://www.instagram.com/reel/DgaXHJgt9CY/",
       "publicado_utc": "2026-12-01T16:01:23Z",
       "retraso_min": 1
+    },
+    {
+      "fecha": "2026-12-02",
+      "tema": "teclado_portatil",
+      "estilo": "reel",
+      "variante": 0,
+      "imagen": "reel_2026-12-02.mp4",
+      "asset": "portatil_teclado_bisagras_aislado_01.png",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "reel",
+      "media_id": "18109956341143417",
+      "permalink": "https://www.instagram.com/reel/DgcuLNgy6FV/",
+      "publicado_utc": "2026-12-02T14:01:20Z",
+      "retraso_min": 1,
+      "musica": "9jackjack8-progressive-retrowave-295305.mp3"
     }
   ]
 }
