@@ -1,15 +1,16 @@
 # Estado del publicador de Instagram
-_Actualizado: 2026-12-02 17:01 (hora de Madrid)_
+_Actualizado: 2026-12-03 17:58 (hora de Madrid)_
 
 ## Resumen
 - Sistema: ✅ activo
 - Token de Instagram: no caduca (usuario del sistema). Si algún día falla, se genera otro y se guarda en el secreto `IG_ACCESS_TOKEN`.
-- Publicaciones hechas: 69
-- Última: 2026-12-02 · https://www.instagram.com/reel/Dgc75oiuWtb/
+- Publicaciones hechas: 70
+- Última: 2026-12-03 · https://www.instagram.com/reel/DgfnQpOz0KC/
 
 ## Últimas publicaciones
 | Fecha | Tema | Estilo | Retraso | Enlace |
 |---|---|---|---|---|
+| 2026-12-03 | diag_04 | curiosidad | 58 min | https://www.instagram.com/reel/DgfnQpOz0KC/ |
 | 2026-12-02 | idea_101 | curiosidad | 1 min | https://www.instagram.com/reel/Dgc75oiuWtb/ |
 | 2026-12-02 · reel | Cambio de teclado de portátil | reel | 1 min | https://www.instagram.com/reel/DgcuLNgy6FV/ |
 | 2026-12-01 | mito_05 | curiosidad | 1 min | https://www.instagram.com/reel/DgaXHJgt9CY/ |
@@ -19,12 +20,10 @@ _Actualizado: 2026-12-02 17:01 (hora de Madrid)_
 | 2026-11-29 | glos_01 | curiosidad | 1 min | https://www.instagram.com/reel/DgVNefFMRgB/ |
 | 2026-11-28 | quepasa_05 | curiosidad | 1 min | https://www.instagram.com/reel/DgSorvZKXxD/ |
 | 2026-11-27 | especial_bf_2 | curiosidad | 1 min | https://www.instagram.com/reel/DgQD7KfSU-H/ |
-| 2026-11-27 · reel | Automatización de procesos | reel | 1 min | https://www.instagram.com/reel/DgP2Ne-JrJk/ |
 
 ## Próximas 10 previstas
 | Fecha | Tema | Estilo |
 |---|---|---|
-| mié 2026-12-02 | Cambio de teclado de portátil | C |
 | jue 2026-12-03 | Cambio de batería de tablet | A |
 | vie 2026-12-04 | Reparación de tablet | B |
 | lun 2026-12-07 | Instalación de placa base | A |
@@ -34,6 +33,7 @@ _Actualizado: 2026-12-02 17:01 (hora de Madrid)_
 | vie 2026-12-11 | Copias de seguridad | A |
 | lun 2026-12-14 | Móvil: cambio de batería | B |
 | mar 2026-12-15 | Mantenimiento con seguridad y actualizaciones | C |
+| mié 2026-12-16 | Programas locales a medida | A |
 
 ## Campañas por diseñar
 - 2026-11-23: Aviso previo de Black Friday (oferta por decidir)

@@ -1051,6 +1051,21 @@
       "permalink": "https://www.instagram.com/reel/Dgc75oiuWtb/",
       "publicado_utc": "2026-12-02T16:01:19Z",
       "retraso_min": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "diag_04",
+      "estilo": "curiosidad",
+      "variante": 0,
+      "imagen": "diag_04.mp4",
+      "asset": "curiosidad",
+      "resultado": "publicado",
+      "prueba": false,
+      "tipo": "curiosidad",
+      "media_id": "18075045311784858",
+      "permalink": "https://www.instagram.com/reel/DgfnQpOz0KC/",
+      "publicado_utc": "2026-12-03T16:58:43Z",
+      "retraso_min": 58
     }
   ]
 }
